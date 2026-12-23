@@ -21,3 +21,5 @@ Thumbs.db
 # Output / scratch
 *.log
 output/
+# Personal draft, not for a public repo
+CV.md
